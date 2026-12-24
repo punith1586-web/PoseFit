@@ -1,0 +1,1 @@
+ALTER TABLE public.program_days ADD COLUMN IF NOT EXISTS completed_indices integer[] NOT NULL DEFAULT '{}';
